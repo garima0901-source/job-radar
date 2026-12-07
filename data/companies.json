@@ -4,49 +4,49 @@
   "country": "UK",
   "ats": "greenhouse",
   "slug": "monzo",
-  "jobs": 55
+  "jobs": 66
  },
  {
   "name": "Wise",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "wise",
-  "jobs": 18
+  "jobs": 19
  },
  {
   "name": "Starling Bank",
   "country": "UK",
   "ats": "workable",
   "slug": "starling-bank",
-  "jobs": 94
+  "jobs": 92
  },
  {
   "name": "GoCardless",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "gocardless",
-  "jobs": 23
+  "jobs": 22
  },
  {
   "name": "Deliveroo",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "deliveroo",
-  "jobs": 199
+  "jobs": 190
  },
  {
   "name": "Cleo",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "cleo",
-  "jobs": 15
+  "jobs": 12
  },
  {
   "name": "Tide",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "tide",
-  "jobs": 91
+  "jobs": 95
  },
  {
   "name": "Zopa",
@@ -60,28 +60,28 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "oaknorth",
-  "jobs": 37
+  "jobs": 35
  },
  {
   "name": "Thought Machine",
   "country": "UK",
   "ats": "ashby",
   "slug": "thought-machine",
-  "jobs": 35
+  "jobs": 36
  },
  {
   "name": "Paddle",
   "country": "UK",
   "ats": "ashby",
   "slug": "paddle",
-  "jobs": 13
+  "jobs": 15
  },
  {
   "name": "Primer",
   "country": "UK",
   "ats": "ashby",
   "slug": "primer",
-  "jobs": 15
+  "jobs": 14
  },
  {
   "name": "TrueLayer",
@@ -95,35 +95,35 @@
   "country": "UK",
   "ats": "workable",
   "slug": "yapily",
-  "jobs": 4
+  "jobs": 3
  },
  {
   "name": "Moneybox",
   "country": "UK",
   "ats": "ashby",
   "slug": "moneybox",
-  "jobs": 18
+  "jobs": 14
  },
  {
   "name": "Plum",
   "country": "UK",
   "ats": "workable",
   "slug": "withplum",
-  "jobs": 27
+  "jobs": 24
  },
  {
   "name": "Marshmallow",
   "country": "UK",
   "ats": "ashby",
   "slug": "marshmallow",
-  "jobs": 5
+  "jobs": 7
  },
  {
   "name": "Zego",
   "country": "UK",
   "ats": "ashby",
   "slug": "zego",
-  "jobs": 25
+  "jobs": 9
  },
  {
   "name": "Gousto",
@@ -137,42 +137,42 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "synthesia",
-  "jobs": 22
+  "jobs": 21
  },
  {
   "name": "ElevenLabs",
   "country": "UK",
   "ats": "ashby",
   "slug": "elevenlabs",
-  "jobs": 105
+  "jobs": 93
  },
  {
   "name": "Stability AI",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "stabilityai",
-  "jobs": 3
+  "jobs": 5
  },
  {
   "name": "PolyAI",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "polyai",
-  "jobs": 11
+  "jobs": 10
  },
  {
   "name": "Faculty",
   "country": "UK",
   "ats": "ashby",
   "slug": "faculty",
-  "jobs": 92
+  "jobs": 99
  },
  {
   "name": "Wayve",
   "country": "UK",
   "ats": "ashby",
   "slug": "wayve",
-  "jobs": 151
+  "jobs": 146
  },
  {
   "name": "Tractable",
@@ -193,63 +193,63 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "multiverse",
-  "jobs": 21
+  "jobs": 19
  },
  {
   "name": "Beamery",
   "country": "UK",
   "ats": "ashby",
   "slug": "beamery",
-  "jobs": 5
+  "jobs": 8
  },
  {
   "name": "Snyk",
   "country": "UK",
   "ats": "ashby",
   "slug": "snyk",
-  "jobs": 35
+  "jobs": 33
  },
  {
   "name": "Motorway",
   "country": "UK",
   "ats": "ashby",
   "slug": "motorway",
-  "jobs": 23
+  "jobs": 21
  },
  {
   "name": "Lendable",
   "country": "UK",
   "ats": "ashby",
   "slug": "lendable",
-  "jobs": 60
+  "jobs": 54
  },
  {
   "name": "ComplyAdvantage",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "complyadvantage",
-  "jobs": 20
+  "jobs": 22
  },
  {
   "name": "Signal AI",
   "country": "UK",
   "ats": "ashby",
   "slug": "signal-ai",
-  "jobs": 1
+  "jobs": 2
  },
  {
   "name": "Quantexa",
   "country": "UK",
   "ats": "ashby",
   "slug": "quantexa",
-  "jobs": 58
+  "jobs": 61
  },
  {
   "name": "Peak AI",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "peak",
-  "jobs": 64
+  "jobs": 58
  },
  {
   "name": "Juro",
@@ -270,21 +270,21 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "oyster",
-  "jobs": 15
+  "jobs": 12
  },
  {
   "name": "Ebury",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "ebury",
-  "jobs": 171
+  "jobs": 180
  },
  {
   "name": "Modulr",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "modulrfinance",
-  "jobs": 18
+  "jobs": 22
  },
  {
   "name": "ClearBank",
@@ -298,7 +298,7 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "griffin",
-  "jobs": 4
+  "jobs": 7
  },
  {
   "name": "Kroo",
@@ -312,14 +312,14 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "allica-bank",
-  "jobs": 28
+  "jobs": 30
  },
  {
   "name": "Freetrade",
   "country": "UK",
   "ats": "ashby",
   "slug": "freetrade",
-  "jobs": 6
+  "jobs": 3
  },
  {
   "name": "Healx",
@@ -333,7 +333,7 @@
   "country": "UK",
   "ats": "greenhouse",
   "slug": "isomorphiclabs",
-  "jobs": 38
+  "jobs": 39
  },
  {
   "name": "CuspAI",
@@ -347,7 +347,7 @@
   "country": "UK",
   "ats": "greenhouse",
   "slug": "physicsx",
-  "jobs": 44
+  "jobs": 45
  },
  {
   "name": "Unitary",
@@ -368,14 +368,14 @@
   "country": "UK",
   "ats": "workable",
   "slug": "lyst",
-  "jobs": 5
+  "jobs": 6
  },
  {
   "name": "Numan",
   "country": "UK",
   "ats": "lever",
   "slug": "numan",
-  "jobs": 9
+  "jobs": 8
  },
  {
   "name": "What3words",
@@ -406,6 +406,13 @@
   "jobs": 3
  },
  {
+  "name": "Bink",
+  "country": "UK",
+  "ats": "recruitee",
+  "slug": "bink",
+  "jobs": 38
+ },
+ {
   "name": "Ophelos",
   "country": "UK",
   "ats": "greenhouse",
@@ -413,39 +420,25 @@
   "jobs": 5
  },
  {
-  "name": "Ember",
-  "country": "UK",
-  "ats": "recruitee",
-  "slug": "ember",
-  "jobs": 13
- },
- {
-  "name": "Uncapped",
-  "country": "UK",
-  "ats": "workable",
-  "slug": "uncapped",
-  "jobs": 4
- },
- {
   "name": "Duco",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "duco",
-  "jobs": 11
+  "jobs": 12
  },
  {
   "name": "Kaluza",
   "country": "UK",
   "ats": "ashby",
   "slug": "kaluza",
-  "jobs": 59
+  "jobs": 57
  },
  {
   "name": "Ohme",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "ohme",
-  "jobs": 21
+  "jobs": 9
  },
  {
   "name": "Zilch",
@@ -459,7 +452,7 @@
   "country": "UK",
   "ats": "lever",
   "slug": "airalo",
-  "jobs": 14
+  "jobs": 8
  },
  {
   "name": "Hyperexponential",
@@ -480,7 +473,7 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "flock",
-  "jobs": 11
+  "jobs": 10
  },
  {
   "name": "Trustonic",
@@ -494,7 +487,7 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "gearset",
-  "jobs": 11
+  "jobs": 9
  },
  {
   "name": "Heron Data",
@@ -515,7 +508,7 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "accurx",
-  "jobs": 10
+  "jobs": 11
  },
  {
   "name": "Dojo",
@@ -529,7 +522,7 @@
   "country": "UK",
   "ats": "greenhouse",
   "slug": "butternutbox",
-  "jobs": 40
+  "jobs": 42
  },
  {
   "name": "Mintago",
@@ -543,7 +536,7 @@
   "country": "UK",
   "ats": "lever",
   "slug": "quantinuum",
-  "jobs": 118
+  "jobs": 116
  },
  {
   "name": "Riverlane",
@@ -560,18 +553,11 @@
   "jobs": 3
  },
  {
-  "name": "Adarga",
-  "country": "UK",
-  "ats": "recruitee",
-  "slug": "adarga",
-  "jobs": 3
- },
- {
   "name": "Helsing",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "helsing",
-  "jobs": 176
+  "jobs": 173
  },
  {
   "name": "Unlikely AI",
@@ -585,70 +571,70 @@
   "country": "UK",
   "ats": "ashby",
   "slug": "mazehq",
-  "jobs": 4
+  "jobs": 3
  },
  {
   "name": "Encord",
   "country": "UK",
   "ats": "ashby",
   "slug": "encord",
-  "jobs": 32
+  "jobs": 30
  },
  {
   "name": "Prolific",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "prolific",
-  "jobs": 33
+  "jobs": 38
  },
  {
   "name": "Instil",
   "country": "UK",
   "ats": "ashby",
   "slug": "instil",
-  "jobs": 3
+  "jobs": 1
  },
  {
   "name": "Wordsmith",
   "country": "UK",
   "ats": "ashby",
   "slug": "wordsmith",
-  "jobs": 33
+  "jobs": 34
  },
  {
   "name": "Granola",
   "country": "UK",
   "ats": "ashby",
   "slug": "granola",
-  "jobs": 20
+  "jobs": 21
  },
  {
   "name": "Flo Health",
   "country": "UK",
   "ats": "greenhouse",
   "slug": "flohealth",
-  "jobs": 29
+  "jobs": 33
  },
  {
   "name": "Nory",
   "country": "UK",
   "ats": "ashby",
   "slug": "nory",
-  "jobs": 3
+  "jobs": 6
  },
  {
   "name": "Nethermind",
   "country": "UK",
   "ats": "ashby",
   "slug": "nethermind",
-  "jobs": 2
+  "jobs": 3
  },
  {
   "name": "Elliptic",
   "country": "UK",
   "ats": "ashby",
   "slug": "elliptic",
-  "jobs": 24
+  "jobs": 22
  },
  {
   "name": "Codat",
@@ -676,26 +662,26 @@
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "n26",
-  "jobs": 27
+  "jobs": 23
  },
  {
   "name": "Raisin",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "raisin",
-  "jobs": 35
+  "jobs": 34
  },
  {
   "name": "Solaris",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "solarisbank",
-  "jobs": 19
+  "jobs": 15
  },
  {
   "name": "Personio",
   "country": "Germany",
-  "ats": "recruitee",
+  "ats": "personio",
   "slug": "personio",
   "jobs": 1
  },
@@ -704,140 +690,140 @@
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "celonis",
-  "jobs": 256
+  "jobs": 237
  },
  {
   "name": "Contentful",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "contentful",
-  "jobs": 49
+  "jobs": 48
  },
  {
   "name": "GetYourGuide",
   "country": "Germany",
   "ats": "ashby",
   "slug": "getyourguide",
-  "jobs": 71
+  "jobs": 73
  },
  {
   "name": "Flix",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "flix",
-  "jobs": 176
+  "jobs": 172
  },
  {
   "name": "Enpal",
   "country": "Germany",
   "ats": "ashby",
   "slug": "enpal",
-  "jobs": 189
+  "jobs": 193
  },
  {
   "name": "1Komma5",
   "country": "Germany",
   "ats": "personio",
   "slug": "1komma5grad",
-  "jobs": 352
+  "jobs": 353
  },
  {
   "name": "Forto",
   "country": "Germany",
   "ats": "ashby",
   "slug": "forto",
-  "jobs": 11
+  "jobs": 12
  },
  {
   "name": "Clark",
   "country": "Germany",
   "ats": "ashby",
   "slug": "clark",
-  "jobs": 19
+  "jobs": 10
  },
  {
   "name": "Grover",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "grover",
-  "jobs": 7
+  "jobs": 6
  },
  {
   "name": "Aleph Alpha",
   "country": "Germany",
   "ats": "ashby",
   "slug": "alephalpha",
-  "jobs": 2
+  "jobs": 8
  },
  {
   "name": "DeepL",
   "country": "Germany",
   "ats": "ashby",
   "slug": "deepl",
-  "jobs": 10
+  "jobs": 8
  },
  {
   "name": "Black Forest Labs",
   "country": "Germany",
   "ats": "ashby",
   "slug": "black-forest-labs",
-  "jobs": 20
+  "jobs": 21
  },
  {
   "name": "Parloa",
   "country": "Germany",
   "ats": "ashby",
   "slug": "parloa",
-  "jobs": 39
+  "jobs": 42
  },
  {
   "name": "n8n",
   "country": "Germany",
   "ats": "ashby",
   "slug": "n8n",
-  "jobs": 77
+  "jobs": 87
  },
  {
   "name": "Staffbase",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "staffbase",
-  "jobs": 30
+  "jobs": 24
  },
  {
   "name": "Moss",
   "country": "Germany",
   "ats": "ashby",
   "slug": "moss",
-  "jobs": 34
+  "jobs": 32
  },
  {
   "name": "Pliant",
   "country": "Germany",
   "ats": "ashby",
   "slug": "pliant",
-  "jobs": 28
+  "jobs": 29
  },
  {
   "name": "Billie",
   "country": "Germany",
   "ats": "ashby",
   "slug": "billie",
-  "jobs": 1
+  "jobs": 2
  },
  {
   "name": "Upvest",
   "country": "Germany",
   "ats": "ashby",
   "slug": "upvest",
-  "jobs": 33
+  "jobs": 32
  },
  {
   "name": "Finn",
   "country": "Germany",
   "ats": "lever",
   "slug": "finn",
-  "jobs": 32
+  "jobs": 31
  },
  {
   "name": "Omio",
@@ -851,42 +837,42 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "babbel",
-  "jobs": 10
+  "jobs": 9
  },
  {
   "name": "Tourlane",
   "country": "Germany",
   "ats": "ashby",
   "slug": "tourlane",
-  "jobs": 2
+  "jobs": 1
  },
  {
   "name": "Zenjob",
   "country": "Germany",
   "ats": "ashby",
   "slug": "zenjob",
-  "jobs": 12
+  "jobs": 9
  },
  {
   "name": "Deskbird",
   "country": "Germany",
   "ats": "personio",
   "slug": "deskbird",
-  "jobs": 1
+  "jobs": 2
  },
  {
   "name": "Buena",
   "country": "Germany",
   "ats": "ashby",
   "slug": "buena",
-  "jobs": 25
+  "jobs": 26
  },
  {
   "name": "Isar Aerospace",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "isaraerospace",
-  "jobs": 143
+  "jobs": 141
  },
  {
   "name": "Konux",
@@ -900,14 +886,21 @@
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "sumup",
-  "jobs": 338
+  "jobs": 356
+ },
+ {
+  "name": "Adjust",
+  "country": "Germany",
+  "ats": "recruitee",
+  "slug": "adjust",
+  "jobs": 31
  },
  {
   "name": "Commercetools",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "commercetools",
-  "jobs": 24
+  "jobs": 22
  },
  {
   "name": "Penta",
@@ -921,7 +914,7 @@
   "country": "Germany",
   "ats": "lever",
   "slug": "unzer",
-  "jobs": 16
+  "jobs": 14
  },
  {
   "name": "Kaia Health",
@@ -935,14 +928,14 @@
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "avimedical",
-  "jobs": 40
+  "jobs": 42
  },
  {
   "name": "Enmacc",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "enmacc",
-  "jobs": 4
+  "jobs": 7
  },
  {
   "name": "Remberg",
@@ -970,28 +963,28 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "proxima-fusion",
-  "jobs": 60
+  "jobs": 59
  },
  {
   "name": "Marvel Fusion",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "marvelfusion",
-  "jobs": 20
+  "jobs": 23
  },
  {
   "name": "The Exploration Company",
   "country": "Germany",
   "ats": "ashby",
   "slug": "the-exploration-company",
-  "jobs": 125
+  "jobs": 131
  },
  {
   "name": "Planet A Foods",
   "country": "Germany",
   "ats": "personio",
   "slug": "planetafoods",
-  "jobs": 6
+  "jobs": 5
  },
  {
   "name": "Airup",
@@ -1005,7 +998,7 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "knowunity",
-  "jobs": 5
+  "jobs": 6
  },
  {
   "name": "GoStudent",
@@ -1019,7 +1012,7 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "holidu",
-  "jobs": 19
+  "jobs": 23
  },
  {
   "name": "Finanzguru",
@@ -1040,21 +1033,21 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "qonto",
-  "jobs": 68
+  "jobs": 59
  },
  {
   "name": "Agicap",
   "country": "Germany",
   "ats": "lever",
   "slug": "agicap",
-  "jobs": 25
+  "jobs": 22
  },
  {
   "name": "Tomorrow Bank",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "tomorrow",
-  "jobs": 17
+  "jobs": 19
  },
  {
   "name": "Vivid Money",
@@ -1068,7 +1061,7 @@
   "country": "Germany",
   "ats": "personio",
   "slug": "gnosis",
-  "jobs": 2
+  "jobs": 4
  },
  {
   "name": "Safe",
@@ -1089,14 +1082,14 @@
   "country": "Germany",
   "ats": "lever",
   "slug": "contentsquare",
-  "jobs": 26
+  "jobs": 28
  },
  {
   "name": "Ottonova",
   "country": "Germany",
   "ats": "personio",
   "slug": "ottonova",
-  "jobs": 11
+  "jobs": 10
  },
  {
   "name": "Vay",
@@ -1110,7 +1103,7 @@
   "country": "Germany",
   "ats": "personio",
   "slug": "thermondo",
-  "jobs": 198
+  "jobs": 201
  },
  {
   "name": "Node.energy",
@@ -1127,18 +1120,11 @@
   "jobs": 1
  },
  {
-  "name": "Instagrid",
-  "country": "Germany",
-  "ats": "recruitee",
-  "slug": "instagrid",
-  "jobs": 10
- },
- {
   "name": "Buynomics",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "buynomics",
-  "jobs": 14
+  "jobs": 21
  },
  {
   "name": "Uberall",
@@ -1152,21 +1138,21 @@
   "country": "Germany",
   "ats": "personio",
   "slug": "userlane",
-  "jobs": 5
+  "jobs": 6
  },
  {
   "name": "Mentimeter",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "mentimeter",
-  "jobs": 11
+  "jobs": 17
  },
  {
   "name": "Luminovo",
   "country": "Germany",
   "ats": "ashby",
   "slug": "luminovo",
-  "jobs": 8
+  "jobs": 7
  },
  {
   "name": "Rasa",
@@ -1180,35 +1166,28 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "langdock",
-  "jobs": 12
+  "jobs": 5
  },
  {
   "name": "Tacto",
   "country": "Germany",
   "ats": "ashby",
   "slug": "tacto",
-  "jobs": 28
+  "jobs": 29
  },
  {
   "name": "Flink",
   "country": "Germany",
   "ats": "ashby",
   "slug": "flink",
-  "jobs": 4
+  "jobs": 12
  },
  {
   "name": "Wolt",
   "country": "Germany",
   "ats": "greenhouse",
   "slug": "wolt",
-  "jobs": 183
- },
- {
-  "name": "Auto1",
-  "country": "Germany",
-  "ats": "smartrecruiters",
-  "slug": "auto1",
-  "jobs": 100
+  "jobs": 200
  },
  {
   "name": "Wonderkind",
@@ -1222,35 +1201,35 @@
   "country": "Germany",
   "ats": "ashby",
   "slug": "egym",
-  "jobs": 47
+  "jobs": 45
  },
  {
   "name": "Frontify",
   "country": "Germany",
   "ats": "ashby",
   "slug": "frontify",
-  "jobs": 9
+  "jobs": 11
  },
  {
   "name": "Alan",
   "country": "France",
   "ats": "ashby",
   "slug": "alan",
-  "jobs": 139
+  "jobs": 142
  },
  {
   "name": "Doctolib",
   "country": "France",
   "ats": "ashby",
   "slug": "doctolib",
-  "jobs": 148
+  "jobs": 137
  },
  {
   "name": "Pennylane",
   "country": "France",
   "ats": "ashby",
   "slug": "pennylane",
-  "jobs": 205
+  "jobs": 209
  },
  {
   "name": "Swile",
@@ -1264,14 +1243,14 @@
   "country": "France",
   "ats": "greenhouse",
   "slug": "mirakl",
-  "jobs": 20
+  "jobs": 23
  },
  {
   "name": "Back Market",
   "country": "France",
   "ats": "ashby",
   "slug": "backmarket",
-  "jobs": 27
+  "jobs": 30
  },
  {
   "name": "Ledger",
@@ -1299,28 +1278,28 @@
   "country": "France",
   "ats": "greenhouse",
   "slug": "dataiku",
-  "jobs": 15
+  "jobs": 17
  },
  {
   "name": "Algolia",
   "country": "France",
   "ats": "greenhouse",
   "slug": "algolia",
-  "jobs": 25
+  "jobs": 26
  },
  {
   "name": "Malt",
   "country": "France",
   "ats": "lever",
   "slug": "malt",
-  "jobs": 33
+  "jobs": 29
  },
  {
   "name": "Shift Technology",
   "country": "France",
   "ats": "greenhouse",
   "slug": "shifttechnology",
-  "jobs": 10
+  "jobs": 14
  },
  {
   "name": "Vestiaire Collective",
@@ -1334,14 +1313,14 @@
   "country": "France",
   "ats": "lever",
   "slug": "blablacar",
-  "jobs": 8
+  "jobs": 9
  },
  {
   "name": "Brevo",
   "country": "France",
   "ats": "lever",
   "slug": "brevo",
-  "jobs": 19
+  "jobs": 16
  },
  {
   "name": "Lemlist",
@@ -1355,14 +1334,14 @@
   "country": "France",
   "ats": "ashby",
   "slug": "dust",
-  "jobs": 35
+  "jobs": 34
  },
  {
   "name": "Photoroom",
   "country": "France",
   "ats": "ashby",
   "slug": "photoroom",
-  "jobs": 7
+  "jobs": 9
  },
  {
   "name": "H Company",
@@ -1383,7 +1362,7 @@
   "country": "France",
   "ats": "lever",
   "slug": "pigment",
-  "jobs": 128
+  "jobs": 124
  },
  {
   "name": "Swan",
@@ -1397,21 +1376,21 @@
   "country": "France",
   "ats": "lever",
   "slug": "didomi",
-  "jobs": 4
+  "jobs": 2
  },
  {
   "name": "Sunday",
   "country": "France",
   "ats": "ashby",
   "slug": "sunday",
-  "jobs": 30
+  "jobs": 34
  },
  {
   "name": "Verkor",
   "country": "France",
   "ats": "lever",
   "slug": "verkor",
-  "jobs": 40
+  "jobs": 43
  },
  {
   "name": "Owkin",
@@ -1425,14 +1404,14 @@
   "country": "France",
   "ats": "ashby",
   "slug": "nabla",
-  "jobs": 10
+  "jobs": 9
  },
  {
   "name": "EcoVadis",
   "country": "France",
   "ats": "smartrecruiters",
   "slug": "ecovadis",
-  "jobs": 30
+  "jobs": 28
  },
  {
   "name": "Sweep",
@@ -1440,13 +1419,6 @@
   "ats": "ashby",
   "slug": "sweep",
   "jobs": 7
- },
- {
-  "name": "Upflow",
-  "country": "France",
-  "ats": "ashby",
-  "slug": "upflow",
-  "jobs": 1
  },
  {
   "name": "Kaiko",
@@ -1479,51 +1451,51 @@
  {
   "name": "Crisp",
   "country": "France",
-  "ats": "ashby",
+  "ats": "greenhouse",
   "slug": "crisp",
-  "jobs": 26
+  "jobs": 1
  },
  {
   "name": "Scaleway",
   "country": "France",
   "ats": "lever",
   "slug": "scaleway",
-  "jobs": 38
+  "jobs": 35
  },
  {
   "name": "Platform.sh",
   "country": "France",
   "ats": "greenhouse",
   "slug": "platformsh",
-  "jobs": 8
+  "jobs": 9
  },
  {
   "name": "Alma",
   "country": "France",
   "ats": "ashby",
   "slug": "alma",
-  "jobs": 28
+  "jobs": 35
  },
  {
   "name": "Younited",
   "country": "France",
   "ats": "lever",
   "slug": "younited",
-  "jobs": 11
+  "jobs": 13
  },
  {
   "name": "Voodoo",
   "country": "France",
   "ats": "ashby",
   "slug": "voodoo",
-  "jobs": 106
+  "jobs": 105
  },
  {
   "name": "Believe",
   "country": "France",
   "ats": "smartrecruiters",
   "slug": "believe",
-  "jobs": 26
+  "jobs": 17
  },
  {
   "name": "Doctrine",
@@ -1537,14 +1509,14 @@
   "country": "Sweden",
   "ats": "ashby",
   "slug": "epidemic-sound",
-  "jobs": 33
+  "jobs": 32
  },
  {
   "name": "Trustly",
   "country": "Sweden",
   "ats": "ashby",
   "slug": "trustly",
-  "jobs": 43
+  "jobs": 45
  },
  {
   "name": "Lovable",
@@ -1558,21 +1530,21 @@
   "country": "Sweden",
   "ats": "ashby",
   "slug": "legora",
-  "jobs": 333
+  "jobs": 323
  },
  {
   "name": "Juni",
   "country": "Sweden",
   "ats": "personio",
   "slug": "juni",
-  "jobs": 3
+  "jobs": 2
  },
  {
   "name": "Truecaller",
   "country": "Sweden",
   "ats": "greenhouse",
   "slug": "truecaller",
-  "jobs": 33
+  "jobs": 32
  },
  {
   "name": "Alva Labs",
@@ -1586,14 +1558,14 @@
   "country": "Sweden",
   "ats": "ashby",
   "slug": "kognity",
-  "jobs": 2
+  "jobs": 3
  },
  {
   "name": "Neko Health",
   "country": "Sweden",
   "ats": "ashby",
   "slug": "neko-health",
-  "jobs": 117
+  "jobs": 111
  },
  {
   "name": "Lunar",
@@ -1607,7 +1579,7 @@
   "country": "Sweden",
   "ats": "ashby",
   "slug": "pleo",
-  "jobs": 29
+  "jobs": 19
  },
  {
   "name": "Minna Technologies",
@@ -1624,32 +1596,32 @@
   "jobs": 9
  },
  {
+  "name": "Avalanche Studios",
+  "country": "Sweden",
+  "ats": "lever",
+  "slug": "avalanchestudios",
+  "jobs": 1
+ },
+ {
   "name": "Cellink",
   "country": "Sweden",
   "ats": "greenhouse",
   "slug": "cellink",
-  "jobs": 23
+  "jobs": 21
  },
  {
   "name": "Cognite",
   "country": "Norway",
   "ats": "greenhouse",
   "slug": "cognite",
-  "jobs": 61
- },
- {
-  "name": "Otovo",
-  "country": "Norway",
-  "ats": "recruitee",
-  "slug": "otovo",
-  "jobs": 115
+  "jobs": 53
  },
  {
   "name": "Sanity",
   "country": "Norway",
   "ats": "ashby",
   "slug": "sanity",
-  "jobs": 32
+  "jobs": 34
  },
  {
   "name": "Boost.ai",
@@ -1677,21 +1649,21 @@
   "country": "Denmark",
   "ats": "greenhouse",
   "slug": "trustpilot",
-  "jobs": 35
+  "jobs": 48
  },
  {
   "name": "Too Good To Go",
   "country": "Denmark",
   "ats": "ashby",
   "slug": "toogoodtogo",
-  "jobs": 65
+  "jobs": 54
  },
  {
   "name": "Veo",
   "country": "Denmark",
   "ats": "lever",
   "slug": "veo",
-  "jobs": 25
+  "jobs": 22
  },
  {
   "name": "Siteimprove",
@@ -1705,7 +1677,7 @@
   "country": "Denmark",
   "ats": "ashby",
   "slug": "corti",
-  "jobs": 5
+  "jobs": 6
  },
  {
   "name": "Worksome",
@@ -1719,35 +1691,35 @@
   "country": "Finland",
   "ats": "ashby",
   "slug": "supercell",
-  "jobs": 27
+  "jobs": 28
  },
  {
   "name": "Oura",
   "country": "Finland",
   "ats": "greenhouse",
   "slug": "oura",
-  "jobs": 99
+  "jobs": 97
  },
  {
   "name": "Smartly",
   "country": "Finland",
   "ats": "greenhouse",
   "slug": "smartlyio",
-  "jobs": 72
+  "jobs": 75
  },
  {
   "name": "ICEYE",
   "country": "Finland",
   "ats": "ashby",
   "slug": "iceye",
-  "jobs": 195
+  "jobs": 198
  },
  {
   "name": "Relex",
   "country": "Finland",
   "ats": "greenhouse",
   "slug": "relex",
-  "jobs": 28
+  "jobs": 29
  },
  {
   "name": "Sievo",
@@ -1761,14 +1733,14 @@
   "country": "Finland",
   "ats": "lever",
   "slug": "iqm",
-  "jobs": 9
+  "jobs": 8
  },
  {
   "name": "Hoxhunt",
   "country": "Finland",
   "ats": "ashby",
   "slug": "hoxhunt",
-  "jobs": 13
+  "jobs": 15
  },
  {
   "name": "Remedy",
@@ -1810,7 +1782,7 @@
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "glia",
-  "jobs": 27
+  "jobs": 24
  },
  {
   "name": "Katana",
@@ -1820,18 +1792,11 @@
   "jobs": 1
  },
  {
-  "name": "Sympower",
-  "country": "Estonia_Latvia_Lithuania",
-  "ats": "recruitee",
-  "slug": "sympower",
-  "jobs": 2
- },
- {
   "name": "Nord Security",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "nord-security",
-  "jobs": 96
+  "jobs": 88
  },
  {
   "name": "Omnisend",
@@ -1845,14 +1810,14 @@
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "hostinger",
-  "jobs": 42
+  "jobs": 43
  },
  {
   "name": "Eneba",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "eneba",
-  "jobs": 34
+  "jobs": 27
  },
  {
   "name": "Testlio",
@@ -1880,49 +1845,63 @@
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "surfshark",
-  "jobs": 36
+  "jobs": 35
  },
  {
   "name": "Attio",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "ashby",
   "slug": "attio",
-  "jobs": 22
+  "jobs": 23
+ },
+ {
+  "name": "PVcase",
+  "country": "Estonia_Latvia_Lithuania",
+  "ats": "recruitee",
+  "slug": "pvcase",
+  "jobs": 8
  },
  {
   "name": "TransferGo",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "greenhouse",
   "slug": "transfergo",
-  "jobs": 17
+  "jobs": 16
  },
  {
   "name": "Nfq",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "lever",
   "slug": "nfq",
-  "jobs": 9
+  "jobs": 7
  },
  {
   "name": "Nortal",
   "country": "Estonia_Latvia_Lithuania",
   "ats": "greenhouse",
   "slug": "nortal",
-  "jobs": 28
+  "jobs": 24
  },
  {
   "name": "Mollie",
   "country": "Netherlands",
   "ats": "ashby",
   "slug": "mollie",
-  "jobs": 48
+  "jobs": 43
+ },
+ {
+  "name": "Bunq",
+  "country": "Netherlands",
+  "ats": "recruitee",
+  "slug": "bunq",
+  "jobs": 16
  },
  {
   "name": "Bitvavo",
   "country": "Netherlands",
   "ats": "ashby",
   "slug": "bitvavo",
-  "jobs": 14
+  "jobs": 13
  },
  {
   "name": "Bird",
@@ -1943,28 +1922,35 @@
   "country": "Netherlands",
   "ats": "ashby",
   "slug": "miro",
-  "jobs": 13
+  "jobs": 11
  },
  {
   "name": "Catawiki",
   "country": "Netherlands",
   "ats": "greenhouse",
   "slug": "catawiki",
-  "jobs": 30
+  "jobs": 28
+ },
+ {
+  "name": "Effectory",
+  "country": "Netherlands",
+  "ats": "recruitee",
+  "slug": "effectory",
+  "jobs": 3
  },
  {
   "name": "Tebi",
   "country": "Netherlands",
   "ats": "ashby",
   "slug": "tebi",
-  "jobs": 27
+  "jobs": 28
  },
  {
   "name": "Finom",
   "country": "Netherlands",
   "ats": "greenhouse",
   "slug": "finom",
-  "jobs": 25
+  "jobs": 39
  },
  {
   "name": "Recharge",
@@ -2013,35 +1999,35 @@
   "country": "Netherlands",
   "ats": "lever",
   "slug": "mendix",
-  "jobs": 40
+  "jobs": 37
  },
  {
   "name": "Intercom",
   "country": "Ireland",
   "ats": "greenhouse",
   "slug": "intercom",
-  "jobs": 135
+  "jobs": 130
  },
  {
   "name": "Wayflyer",
   "country": "Ireland",
   "ats": "ashby",
   "slug": "wayflyer",
-  "jobs": 12
+  "jobs": 11
  },
  {
   "name": "Tines",
   "country": "Ireland",
   "ats": "greenhouse",
   "slug": "tines",
-  "jobs": 28
+  "jobs": 34
  },
  {
   "name": "Flipdish",
   "country": "Ireland",
   "ats": "greenhouse",
   "slug": "flipdish",
-  "jobs": 13
+  "jobs": 10
  },
  {
   "name": "LetsGetChecked",
@@ -2055,7 +2041,7 @@
   "country": "Ireland",
   "ats": "ashby",
   "slug": "evervault",
-  "jobs": 6
+  "jobs": 7
  },
  {
   "name": "Kitman Labs",
@@ -2090,21 +2076,21 @@
   "country": "Ireland",
   "ats": "lever",
   "slug": "cartrawler",
-  "jobs": 11
+  "jobs": 10
  },
  {
   "name": "Gamma",
   "country": "Ireland",
   "ats": "ashby",
   "slug": "gamma",
-  "jobs": 19
+  "jobs": 21
  },
  {
   "name": "Fonoa",
   "country": "Ireland",
   "ats": "ashby",
   "slug": "fonoa",
-  "jobs": 17
+  "jobs": 15
  },
  {
   "name": "Sisu",
@@ -2118,35 +2104,28 @@
   "country": "Switzerland",
   "ats": "greenhouse",
   "slug": "scandit",
-  "jobs": 9
- },
- {
-  "name": "Climeworks",
-  "country": "Switzerland",
-  "ats": "recruitee",
-  "slug": "climeworks",
-  "jobs": 9
+  "jobs": 10
  },
  {
   "name": "Nexthink",
   "country": "Switzerland",
   "ats": "smartrecruiters",
   "slug": "nexthink",
-  "jobs": 59
+  "jobs": 54
  },
  {
   "name": "ANYbotics",
   "country": "Switzerland",
   "ats": "lever",
   "slug": "anybotics",
-  "jobs": 30
+  "jobs": 29
  },
  {
   "name": "SonarSource",
   "country": "Switzerland",
   "ats": "lever",
   "slug": "sonarsource",
-  "jobs": 111
+  "jobs": 114
  },
  {
   "name": "DeepJudge",
@@ -2160,7 +2139,7 @@
   "country": "Switzerland",
   "ats": "greenhouse",
   "slug": "proton",
-  "jobs": 41
+  "jobs": 45
  },
  {
   "name": "Ethereum Foundation",
@@ -2174,77 +2153,77 @@
   "country": "Switzerland",
   "ats": "smartrecruiters",
   "slug": "swissquote",
-  "jobs": 33
+  "jobs": 36
  },
  {
   "name": "Abacus",
   "country": "Switzerland",
   "ats": "greenhouse",
   "slug": "abacus",
-  "jobs": 41
+  "jobs": 32
  },
  {
   "name": "Bitpanda",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "bitpanda",
-  "jobs": 38
+  "jobs": 24
  },
  {
   "name": "Refurbed",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "refurbed",
-  "jobs": 13
+  "jobs": 12
  },
  {
   "name": "Storyblok",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "storyblok",
-  "jobs": 10
+  "jobs": 9
  },
  {
   "name": "PlanRadar",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "planradar",
-  "jobs": 5
+  "jobs": 4
  },
  {
   "name": "Bitmovin",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "bitmovin",
-  "jobs": 12
+  "jobs": 9
  },
  {
   "name": "Fiskaly",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "fiskaly",
-  "jobs": 13
+  "jobs": 12
  },
  {
   "name": "eversports",
   "country": "Austria",
   "ats": "greenhouse",
   "slug": "eversports",
-  "jobs": 9
+  "jobs": 10
  },
  {
   "name": "Cabify",
   "country": "Spain_Portugal",
   "ats": "greenhouse",
   "slug": "cabify",
-  "jobs": 37
+  "jobs": 28
  },
  {
   "name": "TravelPerk",
   "country": "Spain_Portugal",
   "ats": "ashby",
   "slug": "perk",
-  "jobs": 115
+  "jobs": 113
  },
  {
   "name": "Typeform",
@@ -2258,14 +2237,14 @@
   "country": "Spain_Portugal",
   "ats": "greenhouse",
   "slug": "wallapop",
-  "jobs": 3
+  "jobs": 4
  },
  {
   "name": "Jobandtalent",
   "country": "Spain_Portugal",
   "ats": "lever",
   "slug": "jobandtalent",
-  "jobs": 31
+  "jobs": 32
  },
  {
   "name": "Feedzai",
@@ -2307,28 +2286,28 @@
   "country": "Spain_Portugal",
   "ats": "greenhouse",
   "slug": "indiecampers",
-  "jobs": 583
+  "jobs": 511
  },
  {
   "name": "Anchorage",
   "country": "Spain_Portugal",
   "ats": "lever",
   "slug": "anchorage",
-  "jobs": 19
+  "jobs": 14
  },
  {
   "name": "Lodgify",
   "country": "Spain_Portugal",
   "ats": "lever",
   "slug": "lodgify",
-  "jobs": 8
+  "jobs": 9
  },
  {
   "name": "Docplanner",
   "country": "Spain_Portugal",
   "ats": "ashby",
   "slug": "docplanner",
-  "jobs": 37
+  "jobs": 33
  },
  {
   "name": "Deporvillage",
@@ -2342,14 +2321,14 @@
   "country": "Italy",
   "ats": "ashby",
   "slug": "satispay",
-  "jobs": 77
+  "jobs": 79
  },
  {
   "name": "Prima",
   "country": "Italy",
   "ats": "lever",
   "slug": "prima",
-  "jobs": 91
+  "jobs": 90
  },
  {
   "name": "Musixmatch",
@@ -2370,14 +2349,14 @@
   "country": "Belgium_Luxembourg",
   "ats": "greenhouse",
   "slug": "showpad",
-  "jobs": 25
+  "jobs": 26
  },
  {
   "name": "Lighthouse",
   "country": "Belgium_Luxembourg",
   "ats": "greenhouse",
   "slug": "lighthouse",
-  "jobs": 38
+  "jobs": 29
  },
  {
   "name": "Silverfin",
@@ -2398,7 +2377,7 @@
   "country": "Belgium_Luxembourg",
   "ats": "ashby",
   "slug": "keyrock",
-  "jobs": 11
+  "jobs": 13
  },
  {
   "name": "Datacamp",
@@ -2412,7 +2391,7 @@
   "country": "Belgium_Luxembourg",
   "ats": "ashby",
   "slug": "salonkee",
-  "jobs": 88
+  "jobs": 92
  },
  {
   "name": "Brainly",
@@ -2433,7 +2412,7 @@
   "country": "Poland_CEE_Balkans",
   "ats": "ashby",
   "slug": "uipath",
-  "jobs": 108
+  "jobs": 110
  },
  {
   "name": "Ramp Network",
@@ -2454,14 +2433,14 @@
   "country": "Poland_CEE_Balkans",
   "ats": "ashby",
   "slug": "apify",
-  "jobs": 13
+  "jobs": 15
  },
  {
   "name": "Make",
   "country": "Poland_CEE_Balkans",
   "ats": "greenhouse",
   "slug": "make",
-  "jobs": 9
+  "jobs": 11
  },
  {
   "name": "Kiwi.com",
@@ -2475,21 +2454,14 @@
   "country": "Poland_CEE_Balkans",
   "ats": "greenhouse",
   "slug": "microblink",
-  "jobs": 7
+  "jobs": 5
  },
  {
   "name": "Toptal",
   "country": "Poland_CEE_Balkans",
   "ats": "lever",
   "slug": "toptal",
-  "jobs": 23
- },
- {
-  "name": "Twisto",
-  "country": "Poland_CEE_Balkans",
-  "ats": "recruitee",
-  "slug": "twisto",
-  "jobs": 1
+  "jobs": 24
  },
  {
   "name": "Emplifi",
@@ -2510,7 +2482,7 @@
   "country": "Poland_CEE_Balkans",
   "ats": "lever",
   "slug": "keboola",
-  "jobs": 5
+  "jobs": 4
  },
  {
   "name": "Omnicalculator",
@@ -2531,28 +2503,28 @@
   "country": "Poland_CEE_Balkans",
   "ats": "lever",
   "slug": "superside",
-  "jobs": 13
+  "jobs": 16
  },
  {
   "name": "Oyster",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "oyster",
-  "jobs": 15
+  "jobs": 12
  },
  {
   "name": "Zapier",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "zapier",
-  "jobs": 8
+  "jobs": 6
  },
  {
   "name": "GitLab",
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "gitlab",
-  "jobs": 244
+  "jobs": 230
  },
  {
   "name": "Buffer",
@@ -2573,21 +2545,21 @@
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "kraken.com",
-  "jobs": 95
+  "jobs": 46
  },
  {
   "name": "Consensys",
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "consensys",
-  "jobs": 12
+  "jobs": 10
  },
  {
   "name": "MoonPay",
   "country": "Global_Remote_First",
   "ats": "lever",
   "slug": "moonpay",
-  "jobs": 22
+  "jobs": 18
  },
  {
   "name": "Blockdaemon",
@@ -2601,7 +2573,7 @@
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "starknetfoundation",
-  "jobs": 3
+  "jobs": 4
  },
  {
   "name": "Eigen Labs",
@@ -2650,35 +2622,35 @@
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "canonical",
-  "jobs": 319
+  "jobs": 318
  },
  {
   "name": "Mattermost",
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "mattermost",
-  "jobs": 11
+  "jobs": 10
  },
  {
   "name": "Posthog",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "posthog",
-  "jobs": 9
+  "jobs": 10
  },
  {
   "name": "Supabase",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "supabase",
-  "jobs": 82
+  "jobs": 83
  },
  {
   "name": "Airbyte",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "airbyte",
-  "jobs": 14
+  "jobs": 11
  },
  {
   "name": "Grafana Labs",
@@ -2692,21 +2664,21 @@
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "tailscale",
-  "jobs": 87
+  "jobs": 90
  },
  {
   "name": "Vercel",
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "vercel",
-  "jobs": 85
+  "jobs": 81
  },
  {
   "name": "Mozilla",
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "mozilla",
-  "jobs": 152
+  "jobs": 166
  },
  {
   "name": "Brave",
@@ -2734,28 +2706,28 @@
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "andela",
-  "jobs": 4
+  "jobs": 1
  },
  {
   "name": "A.Team",
   "country": "Global_Remote_First",
   "ats": "ashby",
-  "slug": "ateam",
-  "jobs": 2
+  "slug": "a-team",
+  "jobs": 1
  },
  {
   "name": "Hopper",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "hopper",
-  "jobs": 33
+  "jobs": 36
  },
  {
   "name": "Time Doctor",
   "country": "Global_Remote_First",
-  "ats": "recruitee",
+  "ats": "smartrecruiters",
   "slug": "timedoctor",
-  "jobs": 3
+  "jobs": 2
  },
  {
   "name": "Lemon.io",
@@ -2769,7 +2741,7 @@
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "stickermule",
-  "jobs": 3
+  "jobs": 2
  },
  {
   "name": "Close",
@@ -2783,7 +2755,7 @@
   "country": "Global_Remote_First",
   "ats": "greenhouse",
   "slug": "customerio",
-  "jobs": 22
+  "jobs": 20
  },
  {
   "name": "Articulate",
@@ -2804,35 +2776,35 @@
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "infisical",
-  "jobs": 11
+  "jobs": 12
  },
  {
   "name": "Temporal",
   "country": "Global_Remote_First",
   "ats": "ashby",
   "slug": "temporal",
-  "jobs": 90
+  "jobs": 96
  },
  {
   "name": "Canva",
   "country": "Australia",
   "ats": "smartrecruiters",
   "slug": "canva",
-  "jobs": 33
+  "jobs": 35
  },
  {
   "name": "Airwallex",
   "country": "Australia",
   "ats": "ashby",
   "slug": "airwallex",
-  "jobs": 504
+  "jobs": 521
  },
  {
   "name": "Culture Amp",
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "cultureamp",
-  "jobs": 27
+  "jobs": 21
  },
  {
   "name": "Deputy",
@@ -2846,7 +2818,7 @@
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "eucalyptus",
-  "jobs": 84
+  "jobs": 71
  },
  {
   "name": "Airtasker",
@@ -2874,21 +2846,21 @@
   "country": "Australia",
   "ats": "ashby",
   "slug": "lorikeet",
-  "jobs": 16
+  "jobs": 17
  },
  {
   "name": "Buildkite",
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "buildkite",
-  "jobs": 11
+  "jobs": 16
  },
  {
   "name": "SiteMinder",
   "country": "Australia",
   "ats": "ashby",
   "slug": "siteminder",
-  "jobs": 36
+  "jobs": 33
  },
  {
   "name": "Mable",
@@ -2902,14 +2874,14 @@
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "prospa",
-  "jobs": 7
+  "jobs": 8
  },
  {
   "name": "Judo Bank",
   "country": "Australia",
   "ats": "smartrecruiters",
   "slug": "judobank",
-  "jobs": 18
+  "jobs": 16
  },
  {
   "name": "Octopus Deploy",
@@ -2923,14 +2895,14 @@
   "country": "Australia",
   "ats": "lever",
   "slug": "q-ctrl",
-  "jobs": 32
+  "jobs": 30
  },
  {
   "name": "Morse Micro",
   "country": "Australia",
   "ats": "ashby",
   "slug": "morse-micro",
-  "jobs": 5
+  "jobs": 4
  },
  {
   "name": "Dovetail",
@@ -2961,25 +2933,18 @@
   "jobs": 8
  },
  {
-  "name": "Wisr",
-  "country": "Australia",
-  "ats": "lever",
-  "slug": "wisr",
-  "jobs": 1
- },
- {
   "name": "Plenti",
   "country": "Australia",
   "ats": "lever",
   "slug": "plenti",
-  "jobs": 6
+  "jobs": 7
  },
  {
   "name": "Splend",
   "country": "Australia",
   "ats": "lever",
   "slug": "splend",
-  "jobs": 11
+  "jobs": 9
  },
  {
   "name": "Jet Charge",
@@ -2993,35 +2958,35 @@
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "cognitiv",
-  "jobs": 4
+  "jobs": 5
  },
  {
   "name": "Blinq",
   "country": "Australia",
   "ats": "lever",
   "slug": "blinq",
-  "jobs": 12
+  "jobs": 11
  },
  {
   "name": "Lyrebird Health",
   "country": "Australia",
   "ats": "ashby",
   "slug": "lyrebird-health",
-  "jobs": 9
+  "jobs": 7
  },
  {
   "name": "Neara",
   "country": "Australia",
   "ats": "ashby",
   "slug": "neara",
-  "jobs": 39
+  "jobs": 47
  },
  {
   "name": "Prezzee",
   "country": "Australia",
   "ats": "greenhouse",
   "slug": "prezzee",
-  "jobs": 9
+  "jobs": 8
  },
  {
   "name": "Enboarder",
@@ -3042,21 +3007,21 @@
   "country": "New_Zealand",
   "ats": "ashby",
   "slug": "xero",
-  "jobs": 116
+  "jobs": 105
  },
  {
   "name": "Halter",
   "country": "New_Zealand",
   "ats": "ashby",
   "slug": "halter",
-  "jobs": 265
+  "jobs": 251
  },
  {
   "name": "Rocket Lab",
   "country": "New_Zealand",
   "ats": "greenhouse",
   "slug": "rocketlab",
-  "jobs": 556
+  "jobs": 544
  },
  {
   "name": "Timely",
@@ -3070,21 +3035,21 @@
   "country": "New_Zealand",
   "ats": "greenhouse",
   "slug": "pushpay",
-  "jobs": 15
+  "jobs": 16
  },
  {
   "name": "Cin7",
   "country": "New_Zealand",
   "ats": "lever",
   "slug": "cin7",
-  "jobs": 17
+  "jobs": 16
  },
  {
   "name": "Tracksuit",
   "country": "New_Zealand",
   "ats": "ashby",
   "slug": "tracksuit",
-  "jobs": 16
+  "jobs": 20
  },
  {
   "name": "Partly",
